@@ -1,0 +1,14 @@
+{
+  "name": "07-bridge-transaction-monitor",
+  "version": "1.0.0",
+  "description": "Monitor a cross-chain transaction hash using destination RPC",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "status": "node src/index.js status"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
